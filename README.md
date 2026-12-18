@@ -54,6 +54,8 @@ Deployment
 Deploy through Streamlit Community Cloud by connecting the GitHub repository and selecting app.py as the main file.
 - GitHub repository: https://github.com/AkulaSrinithya24/AI-Resume-Screening-System.git
 - Live application: https://ai-resume-screening-system-123.streamlit.app/
+
+
 Repository structure
 AI-Resume-Screening-System/
 ├── app.py
