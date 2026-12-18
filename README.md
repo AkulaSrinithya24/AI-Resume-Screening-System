@@ -56,11 +56,16 @@ Deploy through Streamlit Community Cloud by connecting the GitHub repository and
 - Live application: https://ai-resume-screening-system-123.streamlit.app/
 
 
-Repository structure
+
+## Project Structure
+
+```text
 AI-Resume-Screening-System/
+│
 ├── app.py
 ├── requirements.txt
 ├── README.md
+│
 └── documentation/
     └── AI_Resume_Screening_System_Project_Documentation.pdf
-
+```
