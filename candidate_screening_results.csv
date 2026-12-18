@@ -1,0 +1,7 @@
+Rank,Resume,TF-IDF Score (%),Matched Skills,Skill Score (%),Combined Score (%)
+1,Data analytics resume.pdf,13.03,"python, sql, excel, power bi, tableau, data visualization, reporting",46.67,29.85
+2,data engineer sample resume.pdf,33.89,"python, sql, data analysis",20.0,26.95
+3,senior datascientist sample resume.pdf,21.28,"python, sql",13.33,17.31
+4,business analyst sample resume.pdf,14.28,"data analysis, communication",13.33,13.81
+5,python full stack sample resume.pdf,7.8,python,6.67,7.23
+6,java full stack sample resume.pdf,3.91,python,6.67,5.29
